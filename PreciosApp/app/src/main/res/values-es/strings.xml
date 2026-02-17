@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">PreciosApp</string>
+
+    <string name="stats_title">Estadísticas</string>
+    <string name="lbl_count">Número de productos:</string>
+    <string name="lbl_max">Precio máximo:</string>
+    <string name="lbl_min">Precio mínimo:</string>
+    <string name="lbl_avg">Precio medio:</string>
+    <string name="hint_search">Introduce nombre o precio</string>
+    <string name="btn_search">Buscar Producto</string>
+    <string name="btn_filter">Filtrar por Precio</string>
+    <string name="results_title">Resultados</string>
+
+    <string name="err_empty">Por favor introduce un valor</string>
+    <string name="err_format">Formato de número inválido</string>
+    <string name="msg_found">Producto encontrado:</string>
+    <string name="msg_not_found">Producto no existe</string>
+    <string name="msg_filtered">Productos encontrados por debajo de</string>
+
+    <string-array name="product_names">
+        <item>Portátil</item>
+        <item>Ratón</item>
+        <item>Teclado</item>
+        <item>Monitor</item>
+        <item>Cargador</item>
+        <item>Auriculares</item>
+        <item>Cámara Web</item>
+        <item>Memoria USB</item>
+        <item>Tableta</item>
+        <item>Impresora</item>
+    </string-array>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_nueva"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="Nueva Nota"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_eliminar_todas"
+        android:title="Eliminar todas"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_acerca_de"
+        android:title="Acerca de"
+        app:showAsAction="never" />
+</menu>

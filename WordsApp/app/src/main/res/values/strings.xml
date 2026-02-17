@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="sign">Sign in</string>
+    <string name="word">Type a word</string>
+    <string name="search">Search word</string>
+    <string name="matches">Matches</string>
+    <string name="stats_title">Estadísticas de %1$s</string>
+    <string name="lbl_total">Total palabras: %1$d</string>
+    <string name="lbl_vowels">Acaban en vocal: %1$d</string>
+    <string name="lbl_longest">Palabra más larga: %1$s</string>
+    <string name="lbl_results">Resultados:</string>
+    <string name="msg_found">¡Encontrada!</string>
+    <string name="msg_not_found">No encontrada.</string>
+    <string name="app_name">WordsApp</string>
+
+
+    <string name="err_empty_fields">Fields cannot be empty</string>
+    <string name="err_login_failed">Invalid credentials. Attempts left: %1$d</string>
+    <string name="err_login_blocked">Login blocked. Restart app.</string>
+</resources>
